@@ -1,0 +1,582 @@
+# depslib dependency file v1.0
+1761984733 source:d:\umar\c++ projects\3d_engine_v1\main.cpp
+	"imGui/imgui.h"
+	"imGui/imgui_impl_glfw.h"
+	"imGui/imgui_impl_opengl3.h"
+	<iostream>
+	<vector>
+	<GL/glad.h>
+	<GL/glfw3.h>
+	<math.h>
+	<GL/glm/glm.hpp>
+	<GL/glm/gtc/matrix_transform.hpp>
+	<GL/glm/gtc/type_ptr.hpp>
+	<GL/glm/gtx/rotate_vector.hpp>
+	<GL/glm/gtx/vector_angle.hpp>
+	"GL_graphicsLib/shaderClass.h"
+	"GL_graphicsLib/VAO.h"
+	"GL_graphicsLib/VBO.h"
+	"GL_graphicsLib/EBO.h"
+	"GL_graphicsLib/camera.h"
+	"GL_graphicsLib/Texture.h"
+
+1761678920 d:\umar\c++ projects\3d_engine_v1\shaderclass.h
+	<GL/glad.h>
+	<string>
+	<string.h>
+	<fstream>
+	<sstream>
+	<iostream>
+	<cerrno>
+
+1761678925 d:\umar\c++ projects\3d_engine_v1\vao.h
+	<GL/glad.h>
+	"VBO.h"
+
+1761678928 d:\umar\c++ projects\3d_engine_v1\vbo.h
+	<GL/glad.h>
+
+1761678930 d:\umar\c++ projects\3d_engine_v1\ebo.h
+	<GL/glad.h>
+
+1761679861 d:\umar\c++ projects\3d_engine_v1\camera.h
+	<GL/glad.h>
+	<GL/glfw3.h>
+	<math.h>
+	<GL/glm/glm.hpp>
+	<GL/glm/gtc/matrix_transform.hpp>
+	<GL/glm/gtc/type_ptr.hpp>
+	<GL/glm/gtx/rotate_vector.hpp>
+	<GL/glm/gtx/vector_angle.hpp>
+	<windows.h>
+	"shaderClass.h"
+	"shaderClass_Geo.h"
+
+1761678937 d:\umar\c++ projects\3d_engine_v1\shaderclass_geo.h
+	<GL/glad.h>
+	<string>
+	<string.h>
+	<fstream>
+	<sstream>
+	<iostream>
+	<cerrno>
+	"shaderClass.h"
+
+1761680246 d:\umar\c++ projects\3d_engine_v1\texture.h
+	<GL/glad.h>
+	"shaderClass.h"
+	<stb_image.h>
+
+1646913542 source:d:\umar\c++ projects\3d_engine_v1\ebo.cpp
+	"EBO.h"
+
+1646913727 source:d:\umar\c++ projects\3d_engine_v1\shaderclass.cpp
+	"shaderClass.h"
+
+1720801844 source:d:\umar\c++ projects\3d_engine_v1\shaderclass_geo.cpp
+	"shaderClass_Geo.h"
+
+1720965100 source:d:\umar\c++ projects\3d_engine_v1\texture.cpp
+	"Texture.h"
+
+1646996778 source:d:\umar\c++ projects\3d_engine_v1\vao.cpp
+	"VAO.h"
+
+1646913629 source:d:\umar\c++ projects\3d_engine_v1\vbo.cpp
+	"VBO.h"
+
+1761679818 source:d:\umar\c++ projects\3d_engine_v1\glad.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<GL/glad.h>
+	<windows.h>
+	<winapifamily.h>
+	<dlfcn.h>
+
+1721557326 source:d:\umar\c++ projects\3d_engine_v1\camera.cpp
+	"camera.h"
+
+1761680310 source:d:\umar\c++ projects\3d_engine_v1\imageloader.cpp
+	<stb_image.h>
+
+1760462816 source:d:\umar\c++ projects\3d_engine_v1\imgui\imgui.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	<stdio.h>
+	<stdint.h>
+	<Windows.h>
+	<windows.h>
+	<TargetConditionals.h>
+	"stb_sprintf.h"
+	<Carbon/Carbon.h>
+	<shellapi.h>
+	<sys/wait.h>
+	<unistd.h>
+	<imm.h>
+	"imgui_user.inl"
+
+1760462816 d:\umar\c++ projects\3d_engine_v1\imgui\imgui.h
+	"imconfig.h"
+	<float.h>
+	<stdarg.h>
+	<stddef.h>
+	<string.h>
+	<assert.h>
+	"imgui_user.h"
+
+1760462816 d:\umar\c++ projects\3d_engine_v1\imgui\imconfig.h
+
+1760462816 d:\umar\c++ projects\3d_engine_v1\imgui\imgui_internal.h
+	"imgui.h"
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+	<limits.h>
+	<immintrin.h>
+	<nmmintrin.h>
+
+1760462816 source:d:\umar\c++ projects\3d_engine_v1\imgui\imgui_demo.cpp
+	"imgui.h"
+	<ctype.h>
+	<limits.h>
+	<math.h>
+	<stdio.h>
+	<stdlib.h>
+	<stdint.h>
+	<inttypes.h>
+	<emscripten/version.h>
+
+1760462816 source:d:\umar\c++ projects\3d_engine_v1\imgui\imgui_draw.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	"misc/freetype/imgui_freetype.h"
+	<stdio.h>
+	<stdint.h>
+	"imstb_rectpack.h"
+	"imstb_truetype.h"
+	"../stb/stb_image_write.h"
+
+1760462816 d:\umar\c++ projects\3d_engine_v1\imgui\imstb_rectpack.h
+	<stdlib.h>
+	<assert.h>
+
+1760462816 d:\umar\c++ projects\3d_engine_v1\imgui\imstb_truetype.h
+	"stb_truetype.h"
+	<stdio.h>
+	"stb_truetype.h"
+	<math.h>
+	<math.h>
+	<math.h>
+	<math.h>
+	<math.h>
+	<stdlib.h>
+	<assert.h>
+	<string.h>
+	<string.h>
+
+1760462816 source:d:\umar\c++ projects\3d_engine_v1\imgui\imgui_tables.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	<stdint.h>
+
+1760462816 source:d:\umar\c++ projects\3d_engine_v1\imgui\imgui_widgets.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	<stdint.h>
+	"imstb_textedit.h"
+	"imstb_textedit.h"
+
+1760462816 d:\umar\c++ projects\3d_engine_v1\imgui\imstb_textedit.h
+	<string.h>
+
+1760462816 d:\umar\c++ projects\3d_engine_v1\imgui\imgui_impl_glfw.h
+	"imgui.h"
+
+1760462816 d:\umar\c++ projects\3d_engine_v1\imgui\imgui_impl_opengl3.h
+	"imgui.h"
+	<TargetConditionals.h>
+
+1760462816 source:d:\umar\c++ projects\3d_engine_v1\imgui\imgui_impl_opengl3.cpp
+	"imgui.h"
+	"imgui_impl_opengl3.h"
+	<stdio.h>
+	<stdint.h>
+	<TargetConditionals.h>
+	<OpenGLES/ES2/gl.h>
+	<GLES2/gl2.h>
+	<GLES2/gl2ext.h>
+	<OpenGLES/ES3/gl.h>
+	<GLES3/gl3.h>
+	"imgui_impl_opengl3_loader.h"
+	<stdio.h>
+
+1760462816 d:\umar\c++ projects\3d_engine_v1\imgui\imgui_impl_opengl3_loader.h
+	<stdint.h>
+	<windows.h>
+	<stdlib.h>
+	<windows.h>
+	<dlfcn.h>
+	<dlfcn.h>
+
+1761759111 source:d:\umar\c++ projects\3d_engine_v1\imgui\imgui_impl_glfw.cpp
+	"imgui.h"
+	"imgui_impl_glfw.h"
+	<GL/glfw3.h>
+	<GL/glfw3native.h>
+	<GLFW/glfw3native.h>
+	<GLFW/glfw3native.h>
+	<unistd.h>
+	<stdio.h>
+	<emscripten.h>
+	<emscripten/html5.h>
+	<GLFW/emscripten_glfw3.h>
+
+1721557326 source:d:\umar\c++ projects\3d_engine_v1\gl_graphicslib\camera.cpp
+	"camera.h"
+
+1761679861 d:\umar\c++ projects\3d_engine_v1\gl_graphicslib\camera.h
+	<GL/glad.h>
+	<GL/glfw3.h>
+	<math.h>
+	<GL/glm/glm.hpp>
+	<GL/glm/gtc/matrix_transform.hpp>
+	<GL/glm/gtc/type_ptr.hpp>
+	<GL/glm/gtx/rotate_vector.hpp>
+	<GL/glm/gtx/vector_angle.hpp>
+	<windows.h>
+	"shaderClass.h"
+	"shaderClass_Geo.h"
+
+1761678920 d:\umar\c++ projects\3d_engine_v1\gl_graphicslib\shaderclass.h
+	<GL/glad.h>
+	<string>
+	<string.h>
+	<fstream>
+	<sstream>
+	<iostream>
+	<cerrno>
+
+1761678937 d:\umar\c++ projects\3d_engine_v1\gl_graphicslib\shaderclass_geo.h
+	<GL/glad.h>
+	<string>
+	<string.h>
+	<fstream>
+	<sstream>
+	<iostream>
+	<cerrno>
+	"shaderClass.h"
+
+1646913542 source:d:\umar\c++ projects\3d_engine_v1\gl_graphicslib\ebo.cpp
+	"EBO.h"
+
+1761678930 d:\umar\c++ projects\3d_engine_v1\gl_graphicslib\ebo.h
+	<GL/glad.h>
+
+1761679818 source:d:\umar\c++ projects\3d_engine_v1\gl_graphicslib\glad.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<GL/glad.h>
+	<windows.h>
+	<winapifamily.h>
+	<dlfcn.h>
+
+1761680310 source:d:\umar\c++ projects\3d_engine_v1\gl_graphicslib\imageloader.cpp
+	<stb_image.h>
+
+1646913727 source:d:\umar\c++ projects\3d_engine_v1\gl_graphicslib\shaderclass.cpp
+	"shaderClass.h"
+
+1720801844 source:d:\umar\c++ projects\3d_engine_v1\gl_graphicslib\shaderclass_geo.cpp
+	"shaderClass_Geo.h"
+
+1720965100 source:d:\umar\c++ projects\3d_engine_v1\gl_graphicslib\texture.cpp
+	"Texture.h"
+
+1761680246 d:\umar\c++ projects\3d_engine_v1\gl_graphicslib\texture.h
+	<GL/glad.h>
+	"shaderClass.h"
+	<stb_image.h>
+
+1646996778 source:d:\umar\c++ projects\3d_engine_v1\gl_graphicslib\vao.cpp
+	"VAO.h"
+
+1761678925 d:\umar\c++ projects\3d_engine_v1\gl_graphicslib\vao.h
+	<GL/glad.h>
+	"VBO.h"
+
+1761678928 d:\umar\c++ projects\3d_engine_v1\gl_graphicslib\vbo.h
+	<GL/glad.h>
+
+1646913629 source:d:\umar\c++ projects\3d_engine_v1\gl_graphicslib\vbo.cpp
+	"VBO.h"
+
+1762674089 source:d:\umar\c++projects\3d_engine_v1\gl_graphicslib\camera.cpp
+	"camera.h"
+
+1762635536 d:\umar\c++projects\3d_engine_v1\gl_graphicslib\camera.h
+	<GL/glad.h>
+	<GL/glfw3.h>
+	<math.h>
+	<GL/glm/glm.hpp>
+	<GL/glm/gtc/matrix_transform.hpp>
+	<GL/glm/gtc/type_ptr.hpp>
+	<GL/glm/gtx/rotate_vector.hpp>
+	<GL/glm/gtx/vector_angle.hpp>
+	<windows.h>
+	"shaderClass.h"
+	"shaderClass_Geo.h"
+
+1762282982 d:\umar\c++projects\3d_engine_v1\gl_graphicslib\shaderclass.h
+	<GL/glad.h>
+	<string>
+	<string.h>
+	<fstream>
+	<sstream>
+	<iostream>
+	<cerrno>
+
+1761678937 d:\umar\c++projects\3d_engine_v1\gl_graphicslib\shaderclass_geo.h
+	<GL/glad.h>
+	<string>
+	<string.h>
+	<fstream>
+	<sstream>
+	<iostream>
+	<cerrno>
+	"shaderClass.h"
+
+1646913542 source:d:\umar\c++projects\3d_engine_v1\gl_graphicslib\ebo.cpp
+	"EBO.h"
+
+1761678930 d:\umar\c++projects\3d_engine_v1\gl_graphicslib\ebo.h
+	<GL/glad.h>
+
+1761679818 source:d:\umar\c++projects\3d_engine_v1\gl_graphicslib\glad.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<GL/glad.h>
+	<windows.h>
+	<winapifamily.h>
+	<dlfcn.h>
+
+1761680310 source:d:\umar\c++projects\3d_engine_v1\gl_graphicslib\imageloader.cpp
+	<stb_image.h>
+
+1762283191 source:d:\umar\c++projects\3d_engine_v1\gl_graphicslib\shaderclass.cpp
+	"shaderClass.h"
+
+1720801844 source:d:\umar\c++projects\3d_engine_v1\gl_graphicslib\shaderclass_geo.cpp
+	"shaderClass_Geo.h"
+
+1720965100 source:d:\umar\c++projects\3d_engine_v1\gl_graphicslib\texture.cpp
+	"Texture.h"
+
+1761680246 d:\umar\c++projects\3d_engine_v1\gl_graphicslib\texture.h
+	<GL/glad.h>
+	"shaderClass.h"
+	<stb_image.h>
+
+1761985376 source:d:\umar\c++projects\3d_engine_v1\gl_graphicslib\vao.cpp
+	"VAO.h"
+
+1761985365 d:\umar\c++projects\3d_engine_v1\gl_graphicslib\vao.h
+	<GL/glad.h>
+	"VBO.h"
+
+1761986225 d:\umar\c++projects\3d_engine_v1\gl_graphicslib\vbo.h
+	<GL/glad.h>
+	<vector>
+	<GL/glm/glm.hpp>
+
+1761985987 source:d:\umar\c++projects\3d_engine_v1\gl_graphicslib\vbo.cpp
+	"VBO.h"
+
+1760462816 source:d:\umar\c++projects\3d_engine_v1\imgui\imgui.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	<stdio.h>
+	<stdint.h>
+	<Windows.h>
+	<windows.h>
+	<TargetConditionals.h>
+	"stb_sprintf.h"
+	<Carbon/Carbon.h>
+	<shellapi.h>
+	<sys/wait.h>
+	<unistd.h>
+	<imm.h>
+	"imgui_user.inl"
+
+1760462816 d:\umar\c++projects\3d_engine_v1\imgui\imgui.h
+	"imconfig.h"
+	<float.h>
+	<stdarg.h>
+	<stddef.h>
+	<string.h>
+	<assert.h>
+	"imgui_user.h"
+
+1760462816 d:\umar\c++projects\3d_engine_v1\imgui\imconfig.h
+
+1760462816 d:\umar\c++projects\3d_engine_v1\imgui\imgui_internal.h
+	"imgui.h"
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+	<limits.h>
+	<immintrin.h>
+	<nmmintrin.h>
+
+1760462816 source:d:\umar\c++projects\3d_engine_v1\imgui\imgui_demo.cpp
+	"imgui.h"
+	<ctype.h>
+	<limits.h>
+	<math.h>
+	<stdio.h>
+	<stdlib.h>
+	<stdint.h>
+	<inttypes.h>
+	<emscripten/version.h>
+
+1760462816 source:d:\umar\c++projects\3d_engine_v1\imgui\imgui_draw.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	"misc/freetype/imgui_freetype.h"
+	<stdio.h>
+	<stdint.h>
+	"imstb_rectpack.h"
+	"imstb_truetype.h"
+	"../stb/stb_image_write.h"
+
+1760462816 d:\umar\c++projects\3d_engine_v1\imgui\imstb_rectpack.h
+	<stdlib.h>
+	<assert.h>
+
+1760462816 d:\umar\c++projects\3d_engine_v1\imgui\imstb_truetype.h
+	"stb_truetype.h"
+	<stdio.h>
+	"stb_truetype.h"
+	<math.h>
+	<math.h>
+	<math.h>
+	<math.h>
+	<math.h>
+	<stdlib.h>
+	<assert.h>
+	<string.h>
+	<string.h>
+
+1761759111 source:d:\umar\c++projects\3d_engine_v1\imgui\imgui_impl_glfw.cpp
+	"imgui.h"
+	"imgui_impl_glfw.h"
+	<GL/glfw3.h>
+	<GL/glfw3native.h>
+	<GLFW/glfw3native.h>
+	<GLFW/glfw3native.h>
+	<unistd.h>
+	<stdio.h>
+	<emscripten.h>
+	<emscripten/html5.h>
+	<GLFW/emscripten_glfw3.h>
+
+1760462816 d:\umar\c++projects\3d_engine_v1\imgui\imgui_impl_glfw.h
+	"imgui.h"
+
+1760462816 source:d:\umar\c++projects\3d_engine_v1\imgui\imgui_impl_opengl3.cpp
+	"imgui.h"
+	"imgui_impl_opengl3.h"
+	<stdio.h>
+	<stdint.h>
+	<TargetConditionals.h>
+	<OpenGLES/ES2/gl.h>
+	<GLES2/gl2.h>
+	<GLES2/gl2ext.h>
+	<OpenGLES/ES3/gl.h>
+	<GLES3/gl3.h>
+	"imgui_impl_opengl3_loader.h"
+	<stdio.h>
+
+1760462816 d:\umar\c++projects\3d_engine_v1\imgui\imgui_impl_opengl3.h
+	"imgui.h"
+	<TargetConditionals.h>
+
+1760462816 d:\umar\c++projects\3d_engine_v1\imgui\imgui_impl_opengl3_loader.h
+	<stdint.h>
+	<windows.h>
+	<stdlib.h>
+	<windows.h>
+	<dlfcn.h>
+	<dlfcn.h>
+
+1760462816 source:d:\umar\c++projects\3d_engine_v1\imgui\imgui_tables.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	<stdint.h>
+
+1760462816 source:d:\umar\c++projects\3d_engine_v1\imgui\imgui_widgets.cpp
+	"imgui.h"
+	"imgui_internal.h"
+	<stdint.h>
+	"imstb_textedit.h"
+	"imstb_textedit.h"
+
+1760462816 d:\umar\c++projects\3d_engine_v1\imgui\imstb_textedit.h
+	<string.h>
+
+1763929660 source:d:\umar\c++projects\3d_engine_v1\main.cpp
+	"imGui/imgui.h"
+	"imGui/imgui_impl_glfw.h"
+	"imGui/imgui_impl_opengl3.h"
+	<iostream>
+	<vector>
+	<GL/glad.h>
+	<GL/glfw3.h>
+	<math.h>
+	<GL/glm/glm.hpp>
+	<GL/glm/gtc/matrix_transform.hpp>
+	<GL/glm/gtc/type_ptr.hpp>
+	<GL/glm/gtx/rotate_vector.hpp>
+	<GL/glm/gtx/vector_angle.hpp>
+	"GL_graphicsLib/shaderClass.h"
+	"GL_graphicsLib/VAO.h"
+	"GL_graphicsLib/VBO.h"
+	"GL_graphicsLib/EBO.h"
+	"GL_graphicsLib/camera.h"
+	"GL_graphicsLib/Texture.h"
+	"Renderer.h"
+	"Collider.h"
+
+1763892833 d:\umar\c++projects\3d_engine_v1\renderer.h
+	"imGui/imgui.h"
+	"imGui/imgui_impl_glfw.h"
+	"imGui/imgui_impl_opengl3.h"
+	<iostream>
+	<vector>
+	<algorithm>
+	<GL/glad.h>
+	<GL/glfw3.h>
+	<math.h>
+	<GL/glm/glm.hpp>
+	<GL/glm/gtc/matrix_transform.hpp>
+	<GL/glm/gtc/type_ptr.hpp>
+	<GL/glm/gtx/rotate_vector.hpp>
+	<GL/glm/gtx/vector_angle.hpp>
+	"GL_graphicsLib/shaderClass.h"
+	"GL_graphicsLib/VAO.h"
+	"GL_graphicsLib/VBO.h"
+	"GL_graphicsLib/EBO.h"
+	"GL_graphicsLib/camera.h"
+	"GL_graphicsLib/Texture.h"
+
+1762635668 d:\umar\c++projects\3d_engine_v1\collider.h
+	<iostream>
+	<vector>
+	<GL/glm/glm.hpp>
+	<GL/glm/gtc/matrix_transform.hpp>
+	<GL/glm/gtc/type_ptr.hpp>
+	<GL/glm/gtx/rotate_vector.hpp>
+	<GL/glm/gtx/vector_angle.hpp>
+

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="3D_Engine_v1" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/3D_Engine_v1" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/3D_Engine_v1" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add option="-fexceptions" />
+		</Compiler>
+		<Unit filename="Collider.h" />
+		<Unit filename="FragmentShader.txt" />
+		<Unit filename="FragmentShader_2D.txt" />
+		<Unit filename="FragmentShader_FrameBuffer.txt" />
+		<Unit filename="FragmentShader_Line.txt" />
+		<Unit filename="FragmentShader_triangles.txt" />
+		<Unit filename="GL_graphicsLib/EBO.cpp" />
+		<Unit filename="GL_graphicsLib/EBO.h" />
+		<Unit filename="GL_graphicsLib/ImageLoader.cpp" />
+		<Unit filename="GL_graphicsLib/Texture.cpp" />
+		<Unit filename="GL_graphicsLib/Texture.h" />
+		<Unit filename="GL_graphicsLib/VAO.cpp" />
+		<Unit filename="GL_graphicsLib/VAO.h" />
+		<Unit filename="GL_graphicsLib/VBO.cpp" />
+		<Unit filename="GL_graphicsLib/VBO.h" />
+		<Unit filename="GL_graphicsLib/camera.cpp" />
+		<Unit filename="GL_graphicsLib/camera.h" />
+		<Unit filename="GL_graphicsLib/glad.c">
+			<Option compilerVar="CC" />
+		</Unit>
+		<Unit filename="GL_graphicsLib/shaderClass.cpp" />
+		<Unit filename="GL_graphicsLib/shaderClass.h" />
+		<Unit filename="GL_graphicsLib/shaderClass_Geo.cpp" />
+		<Unit filename="GL_graphicsLib/shaderClass_Geo.h" />
+		<Unit filename="Renderer.h" />
+		<Unit filename="VertexShader.txt" />
+		<Unit filename="VertexShader_2D.txt" />
+		<Unit filename="VertexShader_FrameBuffer.txt" />
+		<Unit filename="VertexShader_Line.txt" />
+		<Unit filename="VertexShaders_triangles.txt" />
+		<Unit filename="imGui/imconfig.h" />
+		<Unit filename="imGui/imgui.cpp" />
+		<Unit filename="imGui/imgui.h" />
+		<Unit filename="imGui/imgui_demo.cpp" />
+		<Unit filename="imGui/imgui_draw.cpp" />
+		<Unit filename="imGui/imgui_impl_glfw.cpp" />
+		<Unit filename="imGui/imgui_impl_glfw.h" />
+		<Unit filename="imGui/imgui_impl_opengl3.cpp" />
+		<Unit filename="imGui/imgui_impl_opengl3.h" />
+		<Unit filename="imGui/imgui_internal.h" />
+		<Unit filename="imGui/imgui_tables.cpp" />
+		<Unit filename="imGui/imgui_widgets.cpp" />
+		<Unit filename="imGui/imstb_rectpack.h" />
+		<Unit filename="imGui/imstb_textedit.h" />
+		<Unit filename="imGui/imstb_truetype.h" />
+		<Unit filename="main.cpp" />
+		<Extensions />
+	</Project>
+</CodeBlocks_project_file>

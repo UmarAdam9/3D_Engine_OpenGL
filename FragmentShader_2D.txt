@@ -1,0 +1,67 @@
+#version 330 core
+
+out vec4 FragColor;
+
+in vec3 color;
+in vec2 uv_coord;
+in float line_len;
+in float line_thickness;
+in float select;
+
+void main()
+{
+    float thickness = line_thickness;
+    vec3 col = color;
+    float val;
+    float blur=0.05;
+    float aspect_ratio = line_len;
+
+    float horizontal_thres=aspect_ratio/2-0.5*blur - thickness;
+
+    vec2 uv = uv_coord;
+
+    if(select == 0.0f)
+    {
+        float radius = length(vec2(horizontal_thres,0) - uv.xy);
+        float radius2 = length(vec2(-horizontal_thres,0) - uv.xy);
+
+        //top and bottom edges
+        if(uv.x < horizontal_thres && uv.x > -horizontal_thres )
+        {
+            if(uv.y < 0.0)
+            {
+                 val = 1.0 - abs( smoothstep(-thickness,-thickness-blur,uv.y));
+            }
+            else
+            {
+                 val = 1.0 - (smoothstep(thickness,thickness+blur,uv.y));
+            }
+        }
+
+        //end caps
+        else
+        {
+            if(uv.x > 0.0)
+                val = 1.0 - smoothstep(thickness,thickness+blur,radius );
+            else
+                val = 1.0 - abs( smoothstep(thickness,thickness+blur,radius2));
+        }
+
+
+        col = val*vec3(1.0f, 0.5f, 0.2f);
+
+
+
+        FragColor = vec4(col.r,col.g,col.b,val);
+    }
+
+    else
+    {
+        val = 1.0 - smoothstep(1.0,1.0+blur,length(uv.xy) );
+        col = val*vec3(1.0f, 0.5f, 0.2f);
+        FragColor = vec4(col.r,col.g,col.b,val);
+
+
+    }
+}
+
